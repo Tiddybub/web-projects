@@ -1,0 +1,16 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor / tooling
+.vscode/
+.idea/
+*.log
+
+# Netlify
+.netlify/
+
+# scratch
+*.bak
+*.tmp
